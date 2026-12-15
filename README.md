@@ -106,7 +106,3 @@ Durante o desenvolvimento deste projeto, são trabalhados conceitos importantes:
 ## 👩‍💻 Autora
 
 Projeto desenvolvido como parte de um desafio prático da **Digital Innovation One (DIO)**.
-
----
-
-**Segurança não é apenas identificar falhas, mas compreender os riscos e saber como preveni-los.** 🛡️
